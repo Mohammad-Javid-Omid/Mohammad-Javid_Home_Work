@@ -1,0 +1,11 @@
+declare
+no number;
+begin
+no :=&Enter_value_for_no;
+if MoD(no,2)=0 then
+dbms_output.put_line('This is Even no');
+else
+dbms_output.put_line('This is odd no');
+end if;
+end;
+/

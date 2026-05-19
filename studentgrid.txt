@@ -1,0 +1,17 @@
+declare
+mar number;
+begin
+mar :=&Enter_vlaue_for_mrks;
+if mar>=90 then
+dbms_output.put_line('student have grade A');
+elsif mar>=75 then
+dbms_output.put_line('student have grade B');
+elsif mar>=60 then
+dbms_output.put_line('student have grade C');
+elsif mar>=55 then
+dbms_output.put_line('student have grade D');
+else
+dbms_output.put_line('student filed');
+end if;
+end;
+/

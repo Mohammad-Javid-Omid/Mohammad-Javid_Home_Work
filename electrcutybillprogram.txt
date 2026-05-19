@@ -1,0 +1,15 @@
+DECLARE    
+u NUMBER; 
+b NUMBER;
+BEGIN   
+u :=&Enter_value_unit;
+ IF u<= 100 THEN  
+  b:= u * 5; 
+  ELSIF u <= 200 THEN 
+  b := (100 * 5) + ((u - 100) * 8);  
+  ELSE      
+  b:= (100 * 5) + (100 * 8) + ((u - 200) * 10);    
+END IF;    
+DBMS_OUTPUT.PUT_LINE('Electricity Total Bill : = '||b);
+END;
+/

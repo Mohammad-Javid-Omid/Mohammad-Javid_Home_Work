@@ -1,0 +1,24 @@
+declare
+a number;
+b number;
+op char(1);
+result number;
+begin
+a :=&Enter_no1;
+b :=&Enter_no2;
+op :='&Enter_action';
+if op ='+' then
+result :=(a+b);
+dbms_output.put_line('The sum of '||result);
+elsif op='-' then
+result :=(a-b);
+dbms_output.put_line('The sub of '||result);
+elsif op='*' then
+result :=(a*b);
+dbms_output.put_line('The sub of '||result);
+elsif op='/' then
+result :=(a/b);
+dbms_output.put_line('The Mul of '||result);
+end if;
+end;
+/

@@ -1,0 +1,9 @@
+declare
+a number;
+Area number;
+begin
+a :=&Enter_value_for_a;
+Area :=a*a;
+dbms_output.put_line('Area of sequer = '||Area);
+end;
+/

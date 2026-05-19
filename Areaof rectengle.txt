@@ -1,0 +1,11 @@
+declare
+l number;
+w number;
+Area number;
+begin
+l :=&Enter_value_for_length_or_l;
+w :=&Enter_value_for_width_or_w;
+Area :=(l*w);
+dbms_output.put_line('Area of rectengal ='||Area);
+end;
+/

@@ -1,0 +1,9 @@
+declare
+n number;
+sumof number;
+begin
+n :=&Enter_no;
+sumof :=(n*n+n)/2;
+dbms_output.put_line('musalsal = '||sumof);
+end;
+/

@@ -1,0 +1,9 @@
+declare
+c number;
+tf number;
+begin
+c :=&Enter_value_for_C;
+tf :=(9/5*c)+32;
+dbms_output.put_line('convert celsious to farnhite : '||tf);
+end;
+/
